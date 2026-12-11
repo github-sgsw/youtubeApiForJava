@@ -27,7 +27,8 @@ java {
 compileJava.options.encoding = 'UTF-8'
 
 dependencies {
-    implementation 'tools.jackson.core:jackson-databind:3.1.2'
+    // Source: https://mvnrepository.com/artifact/tools.jackson.core/jackson-databind
+    implementation 'tools.jackson.core:jackson-databind:3.3.0'
 }
 
 task hello {

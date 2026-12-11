@@ -7,5 +7,5 @@ google cloude で apiキーを取得後、resourceに.envファイルとして�
 ```
 youtubeApiKey=**********
 ```
-gradlew run で実行。  
+gradle run で実行。  
 youtubeでライブ配信中のidを標準入力から入力
